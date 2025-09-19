@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28D7F746-0643-4DC9-AA6F-7290270BEA85}|Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador.csproj|c:\\users\\santo\\documents\\github\\proyecto_determinar_goleador\\proyecto_determinar_goleador\\proyecto_determinar_goleador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D7F746-0643-4DC9-AA6F-7290270BEA85}|Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador.csproj|solutionrelative:proyecto_determinar_goleador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|c:\\users\\santo\\documents\\github\\proyecto_determinar_goleador\\proyecto_determinar_goleador\\proyecto_determinar_goleador_class\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|solutionrelative:proyecto_determinar_goleador_class\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|c:\\users\\santo\\documents\\github\\proyecto_determinar_goleador\\proyecto_determinar_goleador\\proyecto_determinar_goleador_class\\goleador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|solutionrelative:proyecto_determinar_goleador_class\\goleador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|c:\\users\\santo\\documents\\github\\proyecto_determinar_goleador\\proyecto_determinar_goleador\\proyecto_determinar_goleador_class\\golespartido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|solutionrelative:proyecto_determinar_goleador_class\\golespartido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|c:\\users\\santo\\documents\\github\\proyecto_determinar_goleador\\proyecto_determinar_goleador\\proyecto_determinar_goleador_class\\detallepartido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|solutionrelative:proyecto_determinar_goleador_class\\detallepartido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|c:\\users\\santo\\documents\\github\\proyecto_determinar_goleador\\proyecto_determinar_goleador\\proyecto_determinar_goleador_class\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D71E0731-6648-48B4-A1BD-D9BC548917EE}|Proyecto_Determinar_Goleador_Class\\Proyecto_Determinar_Goleador_Class.csproj|solutionrelative:proyecto_determinar_goleador_class\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "app.cs",
+              "DocumentMoniker": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\app.cs",
+              "RelativeDocumentMoniker": "Proyecto_Determinar_Goleador_Class\\app.cs",
+              "ToolTip": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\app.cs*",
+              "RelativeToolTip": "Proyecto_Determinar_Goleador_Class\\app.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAIA+wAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T01:40:07.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Goleador.cs",
+              "DocumentMoniker": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\Goleador.cs",
+              "RelativeDocumentMoniker": "Proyecto_Determinar_Goleador_Class\\Goleador.cs",
+              "ToolTip": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\Goleador.cs",
+              "RelativeToolTip": "Proyecto_Determinar_Goleador_Class\\Goleador.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAxwCIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T01:31:16.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DetallePartido.cs",
+              "DocumentMoniker": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\DetallePartido.cs",
+              "RelativeDocumentMoniker": "Proyecto_Determinar_Goleador_Class\\DetallePartido.cs",
+              "ToolTip": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\DetallePartido.cs",
+              "RelativeToolTip": "Proyecto_Determinar_Goleador_Class\\DetallePartido.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T01:23:52.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GolesPartido.cs",
+              "DocumentMoniker": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\GolesPartido.cs",
+              "RelativeDocumentMoniker": "Proyecto_Determinar_Goleador_Class\\GolesPartido.cs",
+              "ToolTip": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\GolesPartido.cs",
+              "RelativeToolTip": "Proyecto_Determinar_Goleador_Class\\GolesPartido.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T01:19:36.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\Class1.cs",
+              "RelativeDocumentMoniker": "Proyecto_Determinar_Goleador_Class\\Class1.cs",
+              "ToolTip": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador_Class\\Class1.cs",
+              "RelativeToolTip": "Proyecto_Determinar_Goleador_Class\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T01:18:49.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Program.cs",
+              "RelativeDocumentMoniker": "Proyecto_Determinar_Goleador\\Program.cs",
+              "ToolTip": "C:\\Users\\santo\\Documents\\GitHub\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Proyecto_Determinar_Goleador\\Program.cs",
+              "RelativeToolTip": "Proyecto_Determinar_Goleador\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T01:18:14.716Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
